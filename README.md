@@ -12,12 +12,12 @@ Antes de iniciar, asegúrate de tener instalados los siguientes componentes:
 1. Clona el repositorio dentro del directorio de XAMPP:
    ```bash
    cd C:\xampp\htdocs
-   git clone https://github.com/usuario/software-canchas-TPI115-Front.git
+   git clone https://github.com/PatriciaFlores1/canchasv-TPI115.git
    ```
 
 2. Ingresa al proyecto:
    ```bash
-   cd software-canchas-TPI115-Front
+   cd canchasv-TPI115
    ```
 
 3. Crea un archivo `.env` en la raíz del proyecto con el siguiente contenido:
