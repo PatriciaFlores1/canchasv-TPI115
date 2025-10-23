@@ -1,0 +1,8 @@
+/* ============================================= */
+/* IMPORTACIONES PRINCIPALES DE TODAS LAS PÁGINAS*/
+/* ============================================= */
+@import url('base.css');
+@import url('components.css');
+@import url('sidebar.css');
+@import url('auth/auth.css');
+@import url('pages/pages.css');
